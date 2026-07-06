@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="timer-card">
+      <div class="decor bow">୨୧</div>
+      <div class="decor sparkle-one">✦</div>
+      <div class="decor sparkle-two">♡</div>
+
+      <header class="header">
+        <h1>♡<span>Stopwatch</span> ♡</h1>
+        <p>Counts in multiples of 3 seconds and stops at 30 seconds.</p>
+      </header>
+
+      <section class="content-area">
+        <aside class="side-decor left-decor">
+          <div class="shelf-card">
+            <div class="flower">🌷</div>
+            <p>You<br>got this!</p>
+          </div>
+        </aside>
+
+        <section class="stopwatch-area" aria-label="Stopwatch">
+          <div class="knob top-knob"></div>
+          <div class="knob left-knob"></div>
+          <div class="knob right-knob"></div>
+
+          <div id="progressRing" class="stopwatch-ring">
+            <div class="inner-ring">
+              <span class="label label-0">0s</span>
+              <span class="label label-3">3s</span>
+              <span class="label label-6">6s</span>
+              <span class="label label-9">9s</span>
+              <span class="label label-12">12s</span>
+              <span class="label label-15">15s</span>
+              <span class="label label-18">18s</span>
+              <span class="label label-21">21s</span>
+              <span class="label label-24">24s</span>
+              <span class="label label-27">27s</span>
+              <span class="label label-30">30s</span>
+
+              <div class="center-display">
+                <div class="small-heart">♡</div>
+                <div id="timeDisplay">0s</div>
+                <div id="stepDisplay">Step 0 of 10</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <aside class="info-panel">
+          <div class="info-box">
+            <div class="info-icon">⏱</div>
+            <div>
+              <h3>30 Second Limit</h3>
+              <p>Step by 3 seconds</p>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="info-box">
+            <div class="info-icon">♡</div>
+            <div>
+              <h3>Step Progress</h3>
+              <p id="miniStep">Step 0 of 10</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="button-row" aria-label="Stopwatch controls">
+        <button id="startBtn" class="control-btn start-btn" type="button">▶ Start</button>
+        <button id="stopBtn" class="control-btn stop-btn" type="button">■ Stop</button>
+        <button id="resetBtn" class="control-btn reset-btn" type="button">↻ Reset</button>
+      </section>
+
+      <section class="timeline-section" aria-label="Timer timeline">
+        <div id="timelineSteps" class="timeline-steps">
+          <div class="timeline-item"><span class="dot"></span><p>0s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>3s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>6s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>9s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>12s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>15s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>18s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>21s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>24s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>27s</p></div>
+          <div class="timeline-item"><span class="dot"></span><p>30s</p></div>
+        </div>
+
+        <div class="note">
+          <span>🌸</span>
+          <p>The timer increases by 3 seconds and automatically stops at 30 seconds.</p>
+          <span>♡</span>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
